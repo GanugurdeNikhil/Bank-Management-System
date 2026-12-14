@@ -1,0 +1,18 @@
+# Byte-compiled / Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / Editor settings
+.vscode/
+.idea/
+
+# OS / temporary Excel lock files
+.DS_Store
+Thumbs.db
+~$*.xlsx
